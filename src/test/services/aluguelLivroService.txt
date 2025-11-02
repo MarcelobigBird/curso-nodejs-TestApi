@@ -1,0 +1,16 @@
+Quando a pessoa usuária alugar um livro, o sistema deve pegar o número de dias alugados e a data de aluguel para calcular e retornar a data de devolução.
+
+Vamos adicionar uma nova coluna na tabela de aluguel de livros contendo a data de devolução do livro.
+
+Usaremos o seguinte script para criar essa coluna:
+
+Script: ALTER TABLE aluguel_livro ADD COLUMN data_devolucao DATE;
+
+Exemplo: se a pessoa usuária alugou o livro no dia 10/06/2023, por 5 dias, precisará devolvâ-lo no dia 15/06/2023.
+
+
+Número de dias alugados tem que ser maior do que 0
+
+A data em que o livro foi alugado não pode ser nula
+
+Retornar a data de devolução do livro validando a quantidade de dias alugados
